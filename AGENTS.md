@@ -15,3 +15,7 @@ Keep this loader and the project-specific sections when regenerating agent instr
 ## Template-specific notes
 
 This repository is a codeless starter and the canonical home of shared policy. Edit `PLATFORM.md`, `LOCALIZATION.md`, `VERSIONING.md` and the integration guide here; do not add a game engine to the template. For an authorized policy edit in this repository, the local files being reviewed are the proposed next policy revision; validate and publish them here without requiring a circular remote update first. Preserve `.github/workflows/publish.yml` and the draft manifest. Track unfinished shared integrations in `TODO.md`.
+
+## Ghost Lift project notes
+
+Preserve this game's DOM/SVG implementation and small scope. Read `docs/STATE.md`, `docs/gameplan.md`, and `docs/tech.md` before changes. Build with `npm run build` and test with `npm test`. `public/game.json` is English catalog metadata; `src/game.js` owns complete English/Russian runtime catalogs. Keep `pg:ghost-lift:locale` and preserve current run state on language changes.

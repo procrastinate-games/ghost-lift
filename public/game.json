@@ -1,29 +1,22 @@
 {
   "schemaVersion": 1,
-  "slug": "game-template",
-  "status": "draft",
-  "title": "Your game title",
-  "shortDescription": "A short invitation to play.",
-  "description": "Describe the player, goal, and main challenge in two or three sentences.",
+  "slug": "ghost-lift",
+  "status": "published",
+  "title": "Ghost Lift",
+  "shortDescription": "Run the Midnight Hotel’s lift. Some spirits should never share a ride.",
+  "description": "Ferry ghostly guests between five floors in a 90-second shift. Destinations are marked, boarding is automatic, and every delivery earns a point. Keep Ember and Frost apart or collect them again after they flee at the next stop.",
   "primaryCategory": "Casual",
-  "categories": [
-    "Casual"
-  ],
+  "categories": ["Casual"],
   "dimension": "2D",
-  "controls": [
-    "Describe keyboard controls.",
-    "Describe touch controls."
-  ],
+  "controls": ["Press the up and down arrow keys to travel one floor.", "Tap the visible Up and Down buttons on mobile. The timer starts with your first move."],
   "languages": "English, Russian",
-  "saveNote": "Describe what is saved locally.",
-  "coverAlt": "Describe the game cover.",
-  "accent": "lime",
+  "saveNote": "Only your selected language is saved locally. Each shift starts fresh.",
+  "coverAlt": "A warm brass lift carries colorful ghosts through the five floors of the Midnight Hotel.",
+  "accent": "purple",
   "startQuery": "",
   "featured": false,
   "showSource": false,
-  "supportedDevices": [
-    "desktop",
-    "mobile"
-  ],
-  "useCustomDomain": true
+  "supportedDevices": ["desktop", "mobile"],
+  "useCustomDomain": true,
+  "lastModified": "2026-12-04"
 }

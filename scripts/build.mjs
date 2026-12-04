@@ -1,0 +1,10 @@
+import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
+const pkg = JSON.parse(await readFile('package.json', 'utf8'));
+const build = { version: process.env.VITE_GAME_VERSION || pkg.version, commit: process.env.VITE_GAME_COMMIT || '', date: process.env.VITE_BUILD_DATE || '' };
+await rm('dist', {recursive:true, force:true});
+await mkdir('dist', {recursive:true});
+const source = (await readFile('src/game.js','utf8')).replace('__BUILD_METADATA__',JSON.stringify(build));
+const html = (await readFile('index.html','utf8')).replace('<script src="./src/game.js"></script>', `<script>\n${source}\n</script>`);
+await writeFile('dist/index.html', html);
+await cp('public','dist',{recursive:true});
+console.log(`Built Ghost Lift v${build.version}`);
