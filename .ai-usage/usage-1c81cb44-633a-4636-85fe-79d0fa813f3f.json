@@ -1,0 +1,22 @@
+{
+  "schema": "game-ai-usage/report@2",
+  "report_id": "1c81cb44-633a-4636-85fe-79d0fa813f3f",
+  "repo": "procrastinate-games/ghost-lift",
+  "date": "2026-12-04",
+  "accuracy": "unknown",
+  "models": [
+    {
+      "provider": "openai",
+      "model": null,
+      "price_tier": null,
+      "calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "cache_read_tokens": null,
+      "cache_write_tokens": null,
+      "cache_write_5m_tokens": null,
+      "cache_write_1h_tokens": null
+    }
+  ]
+}

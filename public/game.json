@@ -10,7 +10,7 @@
   "dimension": "2D",
   "controls": ["Press the up and down arrow keys to travel one floor.", "Tap the visible Up and Down buttons on mobile. The timer starts with your first move."],
   "languages": "English, Russian",
-  "saveNote": "Only your selected language is saved locally. Each shift starts fresh.",
+  "saveNote": "Language and sound preferences are saved locally. Each shift starts fresh.",
   "coverAlt": "A warm brass lift carries colorful ghosts through the five floors of the Midnight Hotel.",
   "accent": "purple",
   "startQuery": "",
